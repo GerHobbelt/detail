@@ -26,7 +26,7 @@
 
 int test_main(int argc, char* argv[]);
 
-int cpp_main(int argc, char* argv[])
+int cpp_main(int argc, const char** argv)
 {
   std::cout << BOOST_COMPILER
 #ifdef __GNUC__
